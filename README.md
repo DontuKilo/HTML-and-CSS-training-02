@@ -1,1 +1,1 @@
-# HTML-and-CSS-training-02
+# ⚙️HTML & CSS training №2
